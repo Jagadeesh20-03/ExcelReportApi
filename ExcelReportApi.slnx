@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ExcelReportApi/ExcelReportApi.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ExcelReportApi.Tests/ExcelReportApi.Tests.csproj" />
+  </Folder>
+</Solution>
